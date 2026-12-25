@@ -74,7 +74,7 @@ I enjoy solving real-world problems through clean code, thoughtful architecture,
   <a href="mailto:mujahidul.siyam@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Gmail" />
   </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/mujahidulsiyam">
     <img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub" />
   </a>
 </p>
@@ -82,19 +82,19 @@ I enjoy solving real-world problems through clean code, thoughtful architecture,
 - 📧 Email: **mujahidul.siyam@gmail.com**
 - 📍 Location: **Bangladesh**
 - 💼 LinkedIn: [Mujahidul Islam](https://www.linkedin.com/in/mujahidulsiyam/)
-- 🐙 GitHub: [YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
+- 🐙 GitHub: [mujahidulsiyam](https://github.com/mujahidulsiyam)
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mujahidulsiyam&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mujahidulsiyam&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=mujahidulsiyam&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -102,7 +102,7 @@ I enjoy solving real-world problems through clean code, thoughtful architecture,
 ## 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" />
+  <img src="https://raw.githubusercontent.com/mujahidulsiyam/mujahidulsiyam/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" />
 </p>
 
 ---
