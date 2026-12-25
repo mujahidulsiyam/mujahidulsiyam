@@ -8,10 +8,10 @@
 
 \<p align="center">
 &#x20; \<a href="[https://www.linkedin.com/in/mujahidulsiyam/](https://www.linkedin.com/in/mujahidulsiyam/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />
 &#x20; \</a>
 &#x20; \<a href="mailto\:mujahidul.siyam\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
 &#x20; \</a>
 \</p>
 
@@ -33,50 +33,54 @@ I enjoy solving real-world problems through clean code, thoughtful architecture,
 
 ## 🛠️ Tech Stack & Tools
 
-**Frontend Development**
+### Frontend Development
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind)" alt="Frontend Skills" />
 \</p>
 
-**Backend Development**
+### Backend Development
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" alt="Backend Skills" />
 \</p>
 
-**Database & ORM**
+### Database & ORM
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,prisma](https://skillicons.dev/icons?i=postgres,mongodb,prisma)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,prisma](https://skillicons.dev/icons?i=postgres,mongodb,prisma)" alt="Database Skills" />
 \</p>
 
-**Tools & Platforms**
+### Tools & Platforms
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker,postman,linux](https://skillicons.dev/icons?i=git,github,vscode,docker,postman,linux)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker,postman,linux](https://skillicons.dev/icons?i=git,github,vscode,docker,postman,linux)" alt="Tools" />
+\</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p>   \<a href="[https://www.linkedin.com/in/mujahidulsiyam/](https://www.linkedin.com/in/mujahidulsiyam/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" />   \</a>   \<a href="mailto\:mujahidul.siyam\@gmail.com">     \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" width="40" />   \</a> \</p>
+\<p>
+&#x20; \<a href="[https://www.linkedin.com/in/mujahidulsiyam/](https://www.linkedin.com/in/mujahidulsiyam/)">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:mujahidul.siyam\@gmail.com">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" width="40" alt="Gmail" />
+&#x20; \</a>
+\</p>
 
 - 📧 Email: [**mujahidul.siyam@gmail.com**](mailto\:mujahidul.siyam@gmail.com)
 - 📍 Location: **Bangladesh**
-- 💼 LinkedIn: mujahidulsiyam
+- 💼 LinkedIn: [Mujahidul Islam](https://www.linkedin.com/in/mujahidulsiyam/)
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
-\</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" alt="GitHub Stats" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Top Languages" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" />
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
 
 ---
 
