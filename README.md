@@ -101,9 +101,6 @@ I enjoy solving real-world problems through clean code, thoughtful architecture,
 
 ## 🐍 Contribution Activity
 
-
-## 🐍 Contribution Activity
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg">
